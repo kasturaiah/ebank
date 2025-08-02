@@ -1,0 +1,25 @@
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+.not-found-img {
+  height: 50vh;
+}
+.not-found-heading {
+  font-family: 'Roboto';
+  font-size: 26px;
+  font-weight: 600;
+  color: #183b56;
+  margin: 0px;
+  line-height: 1.75;
+}
+.not-found-info {
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 400;
+  color: #5a7184;
+  margin: 0px;
+}
